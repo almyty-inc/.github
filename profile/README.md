@@ -20,7 +20,7 @@ Build, serve, and run AI agents end-to-end — and swap out any layer whenever y
 - **Any API becomes tools.** Import an OpenAPI spec, a GraphQL schema, or point at an MCP server; every operation materializes as a tool your agents can call.
 - **Any protocol out.** Every gateway you build speaks MCP, A2A, UTCP, and Agent Skills — plus an OpenAI-compatible endpoint, so almost anything can talk to it.
 - **Your machines, in the loop.** A small runner daemon connects your laptop, VM, or cluster and publishes its capabilities as tools. Code and credentials stay local.
-- **Yours to run.** Hosted at [app.almyty.com](https://app.almyty.com), or self-host the open-source platform.
+- **Yours to run.** Hosted at [app.almyty.com](https://app.almyty.com), or self-host the open-source core with no usage limits.
 
 ## Try it
 
