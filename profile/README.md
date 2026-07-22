@@ -12,6 +12,7 @@
   <a href="https://docs.almyty.com"><img src="https://img.shields.io/badge/docs-docs.almyty.com-22d3ee" alt="Docs"></a>
   <a href="https://www.npmjs.com/package/@almyty/cli"><img src="https://img.shields.io/npm/v/%40almyty%2Fcli?label=%40almyty%2Fcli&color=8b5cf6" alt="npm"></a>
   <img src="https://img.shields.io/badge/license-Apache--2.0-22d3ee" alt="Apache-2.0">
+  <a href="https://github.com/almyty-inc/almyty"><img src="https://img.shields.io/github/stars/almyty-inc/almyty?style=flat&color=8b5cf6" alt="GitHub stars"></a>
 </p>
 
 Build, serve, and run AI agents end-to-end — and swap out any layer whenever you want:
@@ -44,6 +45,7 @@ A single-model agent will confidently ship a wrong answer. In almyty, a cross-ve
 </p>
 
 <p align="center">
+  <a href="https://github.com/almyty-inc/almyty">Source</a> ·
   <a href="https://almyty.com/quickstart">Quickstart</a> ·
   <a href="https://almyty.com/use-cases">Use cases</a> ·
   <a href="https://docs.almyty.com">Documentation</a> ·
