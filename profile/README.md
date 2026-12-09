@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/almyty-inc/.github/main/profile/assets/almyty-logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/almyty-inc/.github/main/profile/assets/almyty-logo-light.svg" alt="almyty" width="220">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/almyty-inc/.github/0bd520418b9547f65761776ef6ffa27dc3e394ca/profile/assets/almyty-logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/almyty-inc/.github/0bd520418b9547f65761776ef6ffa27dc3e394ca/profile/assets/almyty-logo-light.svg" alt="almyty" width="220">
   </picture>
 </p>
 
