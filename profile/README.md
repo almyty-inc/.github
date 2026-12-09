@@ -5,16 +5,14 @@
   </picture>
 </p>
 
-## Build your own AI assistant
+## Build the AI you wish you could download.
 
-Your flight now lands twenty minutes after your first meeting starts. Build an assistant that catches the clash and asks, “Shall I move it to 10:30?”
+Almyty is a visual builder for AI apps and tools. Pick the model, connect your software, and choose what the AI can do on its own. Draw the steps yourself or let the model find its way. You can put what you build in your app, share it in chat, or give the tools directly to an assistant you already use.
 
-In almyty, pick a model, connect your inbox and calendar, and choose what it remembers. Tick *Ask first* next to calendar changes to keep the final say.
+**[Open the builder](https://app.almyty.com/)** · [Self-host Almyty](https://docs.almyty.com/self-hosting) · [Explore the source](https://github.com/almyty-inc/almyty)
 
-**[Build the personal assistant](https://docs.almyty.com/tutorials/personal-assistant)** · [Open almyty](https://app.almyty.com/)
+### What would you build?
 
-[<img src="https://raw.githubusercontent.com/almyty-inc/almyty/master/docs-site/public/screenshots/tutorials/personal/09-talk-and-ask-first.png" alt="In almyty, Elena has selected two actions that need her approval: sending email and changing a calendar event." width="800">](https://docs.almyty.com/tutorials/personal-assistant)
-
-You can also [build a coding agent on your machine](https://docs.almyty.com/examples/multi-vendor-coding-fleet) or [give tools to an AI you already use](https://docs.almyty.com/examples/your-api-in-a-coding-assistant).
-
-[Explore the source](https://github.com/almyty-inc/almyty) · [Use almyty from a coding agent](https://github.com/almyty-inc/skills) · [Self-host](https://docs.almyty.com/self-hosting)
+- **[A coding agent with a second pair of eyes.](https://docs.almyty.com/examples/multi-vendor-coding-fleet)** Give one coding assistant the implementation and another the tests. Run both on your machine and see which files changed.
+- **[An assistant that remembers where you left off.](https://docs.almyty.com/examples/agent-that-remembers)** Tell it on Monday who signs off on a renewal. Open a fresh chat on Thursday to draft the email. You choose which facts it keeps and who can use them.
+- **[Your own API inside your code editor.](https://docs.almyty.com/examples/your-api-in-a-coding-assistant)** Give your editor an order lookup. Leave the refund button in your own hands. Pick the operations from your API and connect them over MCP.
