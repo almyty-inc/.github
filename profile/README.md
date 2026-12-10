@@ -5,11 +5,16 @@
   </picture>
 </p>
 
-## Build the AI you wish you could download.
+Build your team's AI assistant with the models and tools you choose, then use it in Slack, web chat or your application.
 
-Almyty is a visual builder for AI apps and tools. Pick the model, connect your software, and choose what the AI can do on its own. Draw the steps yourself or let the model find its way. You can put what you build in your app, share it in chat, or give the tools directly to an assistant you already use.
+Already have an assistant you like? Connect your API to almyty and choose which operations that assistant can call.
 
-**[Open the builder](https://app.almyty.com/)** · [Self-host Almyty](https://docs.almyty.com/self-hosting) · [Explore the source](https://github.com/almyty-inc/almyty)
+**[Open the builder](https://app.almyty.com/)** · [Self-host almyty](https://docs.almyty.com/self-hosting) · [Explore the source](https://github.com/almyty-inc/almyty)
+
+**[▶ Watch the 42-second build](https://almyty.com/#builder-demo)**
+
+[![Watch the builder demo. The GitHub API in almyty, with three read operations selected.](https://almyty.com/videos/github-tools.jpg)](https://almyty.com/#builder-demo)
+
 
 ### What would you build?
 
