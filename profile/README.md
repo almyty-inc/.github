@@ -5,11 +5,11 @@
   </picture>
 </p>
 
-Build your team's AI assistant with the models and tools you choose, then use it in Slack, web chat or your application.
+## Build the AI you have in mind.
 
-Already have an assistant you like? Connect your API to almyty and choose which operations that assistant can call.
+Choose how it thinks, what it remembers and what it can do. Combine models and tools in almyty's visual builder, then put your AI in a chat, on your website or inside your app.
 
-**[Open the builder](https://app.almyty.com/)** · [Self-host almyty](https://docs.almyty.com/self-hosting) · [Explore the source](https://github.com/almyty-inc/almyty)
+**[Open the builder](https://app.almyty.com/)** · [Watch the examples](https://almyty.com/use-cases) · [Self-host almyty](https://docs.almyty.com/self-hosting) · [Explore the source](https://github.com/almyty-inc/almyty)
 
 ### What would you build?
 
